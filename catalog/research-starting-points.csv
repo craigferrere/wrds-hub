@@ -1,0 +1,10 @@
+topic,schema_name,table_name,candidate_columns,source,status
+Financial controls,comp,funda,gvkey;datadate;fyear;at;lt;sale,CRAN wrds 0.1.1 manual,Check live catalog and vendor definitions
+Quarterly controls,comp,fundq,gvkey;datadate;fyearq;fqtr;atq;ltq,CRAN wrds 0.1.1 manual,Check live catalog and vendor definitions
+Company attributes,comp,company,gvkey;conm;sic;naics;state;fic;loc,CRAN wrds 0.1.1 manual,Header attributes; verify historical applicability
+Security returns,crsp,msf,permno;date;prc;ret;shrout;cfacpr;cfacshr,Existing local ownership helpers,Check legacy file coverage and current format
+Security identifiers,crsp,msenames,permno;ncusip;shrcd;namedt;nameendt,Existing local ownership helpers,Apply date validity and security class rules
+Financial-security links,crsp,ccmxpf_lnkhist,gvkey;lpermno;linkdt;linkenddt;linktype;linkprim,CRAN wrds 0.1.1 installed source,Preserve open-ended dates and inspect link filters
+13F filing vintages,tfn,s34type1,rdate;fdate;mgrno;mgrname,Existing local ownership helpers,Verify coverage and filing vintages
+13F holdings,tfn,s34type3,fdate;mgrno;cusip;shares,Existing local ownership helpers,Verify holdings and manager-date keys
+Analyst-security links,wrdsapps_link_crsp_ibes,ibcrsphist,ticker;permno;sdate;edate;score,CRAN wrds 0.1.1 manual,Inspect date windows and match quality
